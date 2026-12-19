@@ -1,14 +1,14 @@
 {
   "status": "FAIL",
   "eligible": false,
-  "snapshot_count": 382,
-  "paired_periods": 381,
+  "snapshot_count": 383,
+  "paired_periods": 382,
   "metrics": {
-    "bk_mean_period_return": 0.005979077592780352,
-    "apy_mean_period_return": 0.029121696987020385,
-    "equal_mean_period_return": 0.000362716169240395,
-    "bk_excess_vs_apy": -0.023142619394240033,
-    "bk_excess_vs_equal": 0.005616361423539957
+    "bk_mean_period_return": 0.005963922229075518,
+    "apy_mean_period_return": 0.02904625253890834,
+    "equal_mean_period_return": 0.00036196548139148934,
+    "bk_excess_vs_apy": -0.02308233030983282,
+    "bk_excess_vs_equal": 0.005601956747684028
   },
   "message": "BK does not beat both baselines on the supplied out-of-sample periods.",
   "realized_pnl": false,
